@@ -251,4 +251,4 @@ Download this image of a potato and drag it into your composition. Add a subtle 
 
 **The Final and Most Important Step:** Name your planet!
 
-Then email a jpeg to me! I would love to see what you made!
+Then [email a jpeg to me](mailto:lucy@lucyconklin.com)! I would love to see what you made!

@@ -9,5 +9,3 @@ images:
 order: 24
 tags: ["wildlife", "watercolor"]
 ---
-
-Prints available in the shop.

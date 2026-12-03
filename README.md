@@ -35,7 +35,6 @@ A modern, static portfolio website built with [Astro](https://astro.build), feat
 │   │   ├── index.astro
 │   │   ├── about.astro
 │   │   ├── contact.astro
-│   │   ├── shop.astro
 │   │   ├── now.astro
 │   │   └── work/
 │   │       └── [...slug].astro  # Dynamic work detail pages
@@ -50,7 +49,7 @@ A modern, static portfolio website built with [Astro](https://astro.build), feat
 
 ### Prerequisites
 
-- Node.js 18.20+ or 20.3+ or 22+
+- Node.js 24 (see `.nvmrc`; run `nvm use`)
 - npm
 
 ### Getting Started

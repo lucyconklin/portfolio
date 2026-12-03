@@ -1,0 +1,4 @@
+# ai.txt for lucyconklin.com (https://site.spawning.ai/spawning-ai-txt)
+# All artwork on this site is copyright Lucy Conklin. Not licensed for AI training.
+User-Agent: *
+Disallow: /
